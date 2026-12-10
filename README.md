@@ -1,3 +1,5 @@
+# Deprecated - Use `scintilla-obsidian` from https://github.com/piacsek/scintilla.nvim
+
 # Neovim theme
 Simple neovim high contrast colorscheme inspired on Jetbrain's High Contrast theme. I've fine-tuned this specifically for my Elixir day to day at work.
 
